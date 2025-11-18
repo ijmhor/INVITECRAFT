@@ -39,7 +39,8 @@ def send_links_page():
     
     # عند النشر على Render، سيتم استبدال هذا الرابط بالرابط العام الذي يوفره Render
     # يجب تحديث هذا يدوياً بعد الحصول على رابط Render
-    SERVER_URL = "http://127.0.0.1:5000" 
+    SERVER_URL = "# يجب تحديث هذا يدوياً بعد الحصول على رابط Render
+SERVER_URL = "https://invitecraft-app.onrender.com"" 
     
     for index, row in df.iterrows():
         unique_id = row['الباركود_الفريد']
