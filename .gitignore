@@ -1,0 +1,8 @@
+# ملفات الإعدادات والبيئة السرية
+credentials.json
+.env
+
+# ملفات Python المعتادة للتجاهل
+__pycache__/
+*.pyc
+venv/

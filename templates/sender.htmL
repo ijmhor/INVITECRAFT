@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>إرسال روابط واتساب</title>
+    <style>
+        body { font-family: Tahoma, sans-serif; padding: 20px; background-color: #f4f4f9; }
+        .container { max-width: 800px; margin: auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        h1 { text-align: center; color: #333; }
+        .guest-item { border: 1px solid #ddd; padding: 15px; margin-bottom: 10px; border-radius: 5px; display: flex; justify-content: space-between; align-items: center; }
+        .guest-item a { text-decoration: none; background-color: #25d366; color: white; padding: 10px 15px; border-radius: 5px; font-weight: bold; }
+        .guest-item a:hover { background-color: #1eaf53; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>روابط إرسال الدعوات عبر واتساب</h1>
+        <p>انقر على زر "إرسال" بجوار اسم كل مدعو. سيتم فتح نافذة WhatsApp لإرسال الرسالة المخصصة.</p>
+        {% for link in links %}
+        <div class="guest-item">
+            <span>{{ loop.index }}. {{ link.name }} ({{ link.phone }})</span>
+            <a href="{{ link.whatsapp_link }}" target="_blank">إرسال</a>
+        </div>
+        {% endfor %}
+    </div>
+</body>
+</html>
